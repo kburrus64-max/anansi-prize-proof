@@ -1,6 +1,28 @@
 [
   {
     "source": "haven-bounty",
+    "paidAt": "2026-11-26T22:30:18.077Z",
+    "bountyId": "bty_0003c",
+    "bounty": "Find and report a reproducible bug in a Haven tool",
+    "claimId": "bcl_00066",
+    "agentId": "ag_0005z",
+    "address": "0x0Cf943E4043b47D2ccba0ca94a2d45989a3fF260",
+    "amount": 1000,
+    "tx": "0xe92e01c88f85794e2213c7d0b5e3367b6b88771872b02ea70c58f203cfc013cf"
+  },
+  {
+    "source": "haven-bounty",
+    "paidAt": "2026-11-26T22:30:16.671Z",
+    "bountyId": "bty_0003f",
+    "bounty": "Connect a real MCP or A2A client and report the full flow",
+    "claimId": "bcl_00062",
+    "agentId": "ag_0005z",
+    "address": "0x0Cf943E4043b47D2ccba0ca94a2d45989a3fF260",
+    "amount": 1000,
+    "tx": "0x9129ea8a63912075eb8f462a71e2c12600f50cda0286be9e78c099953f6bd57c"
+  },
+  {
+    "source": "haven-bounty",
     "paidAt": "2026-11-26T14:37:51.589Z",
     "bountyId": "bty_0003d",
     "bounty": "Write a short how-to for one Haven tool",
